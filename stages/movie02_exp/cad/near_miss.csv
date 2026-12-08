@@ -1,0 +1,2 @@
+start_impact,end_impact,impact_ids,n_impacts,t_start_video_s,t_end_video_s,phase_mean_deg,phase_max_dev_deg,phase_excess_deg,period_ratio_min,period_ratio_max,period_ratio_rms,reason
+42,45,42;43;44;45,4,60.25806,65.15838,43.689,20.818,0.818,0.93772,0.97857,0.04022,фаза 20.818° > 20.0° на 0.818°; интервалы в допуске 1T

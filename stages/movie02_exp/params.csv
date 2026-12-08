@@ -1,0 +1,21 @@
+Параметр;Значение;Ед.;Источник;Примечание
+measurements;/home/ignat/projects/boomboom/stages/movie02/cad/measurements.csv;—;вход;movie02/cad/measurements.csv
+measurements_sha256;3425c0049c808eaea4385db9158a8cdef71774df72adddb9a9b4d40ecb59be78;—;sha256;контроль входных данных
+fps;30.000000;кадр/с;ffprobe/кадры;нативное видео
+duration_video;173.033333;с;последний кадр;полная длительность
+slow_motion;16.000000;×;пользователь;480 fps → 30 fps
+min_impacts;4;шт;пользователь;минимум ударов в серии
+period_tol;0.1;—;пользователь;допуск dt/T_local
+phase_tol;20.0;°;пользователь;макс. отклонение от кругового среднего
+near_phase_max;25.0;°;пользователь;граница near-miss по фазе
+impact_count;116;шт;вход;все удары
+interval_count;115;шт;вход;все интервалы
+period_valid_intervals;31;шт;расчёт;|dt/T-1| ≤ period_tol
+period_runs;17;шт;расчёт;непрерывные цепочки 1T
+candidate_windows;8;шт;расчёт;окна ≥ min_impacts
+maximal_valid_windows;3;шт;расчёт;нерасширяемые серии
+selected_series;3;шт;расчёт;без пересечений по ударам
+near_miss_series;1;шт;расчёт;20…25° по фазе
+series_1_impacts;28, 29, 30, 31;—;расчёт;S1: 4 удара, фаза 43.3° ± 11.9°
+series_2_impacts;66, 67, 68, 69;—;расчёт;S2: 4 удара, фаза 2.0° ± 14.3°
+series_3_impacts;60, 61, 62, 63;—;расчёт;S3: 4 удара, фаза 295.5° ± 16.1°

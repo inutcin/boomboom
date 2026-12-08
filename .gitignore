@@ -1,0 +1,150 @@
+# ============================================================================
+# boomboom: что не тащим в репозиторий
+# ----------------------------------------------------------------------------
+# В репозитории остаются исходники, параметры, отчёты, чертежи, STEP/STL,
+# SVG/PNG-результаты и спецификации. Всё, что ниже — локальный кэш,
+# временные файлы, логи, настройки IDE и крупные исходные видео.
+# Если какой-то файл всё же нужен в репозитории, добавьте его принудительно:
+#   git add -f path/to/file
+# ============================================================================
+
+# --- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.python-version
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+.pip/
+pip-wheel-metadata/
+
+# Сборка и установка
+build/
+dist/
+*.egg-info/
+.eggs/
+site/
+*.egg
+MANIFEST
+
+# --- Тесты, покрытие, линтеры ----------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/
+
+# --- Jupyter ----------------------------------------------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# --- Кэши и логи -------------------------------------------------------------
+.cache/
+cache/
+**/cache/
+*.log
+logs/
+**/logs/
+
+# --- Временные и резервные файлы --------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+*.pid
+*.seed
+*.pid.lock
+*.lock
+!package-lock.json
+!poetry.lock
+!Pipfile.lock
+
+# --- ОС ----------------------------------------------------------------------
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- IDE и редакторы ---------------------------------------------------------
+.idea/
+.vscode/
+*.code-workspace
+.project
+.settings/
+.classpath
+*.sublime-project
+*.sublime-workspace
+*.komodoproject
+*.kateproject
+
+# --- CAD/3D: только резервные копии, не сами модели -------------------------
+*.FCStd1
+*.FCStd2
+*.fcstd1
+*.fcstd2
+*.blend1
+*.blend2
+*.blend3
+*.3dm.bak
+*.step.bak
+*.stp.bak
+*.stl.bak
+*.iges.bak
+*.igs.bak
+*.dxf.bak
+*.dwg.bak
+*.f3d.bak
+
+# --- Офисные временные файлы -------------------------------------------------
+~$*
+*.~lock.*
+*.tmp.xlsx
+*.tmp.docx
+*.tmp.pptx
+
+# --- Крупные исходные видео и извлечённые кадры ------------------------------
+# Видео занимает сотни мегабайт; в отчётах остаются только измерения,
+# графики и диагностические кадры. При необходимости добавьте через git add -f.
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+stages/*/pic/frames/
+stages/*/pic/frames_*/
+stages/*/pic/tmp/
+
+# --- Прочее ------------------------------------------------------------------
+*.stackdump
+*.core
+core
+core.*
+*.dSYM/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates

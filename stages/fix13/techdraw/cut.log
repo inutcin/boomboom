@@ -1,9 +1,0 @@
-SVG : /home/r-asian/pack/Projects/Personal/github/boomboom/stages/fix13/techdraw/fig/tube_cut_layout.svg
-PDF : /home/r-asian/pack/Projects/Personal/github/boomboom/stages/fix13/techdraw/pdf/tube_cut_layout.pdf
-PNG : /home/r-asian/pack/Projects/Personal/github/boomboom/stages/fix13/techdraw/pic/tube_cut_layout.png
-CSV : /home/r-asian/pack/Projects/Personal/github/boomboom/stages/fix13/techdraw/cut_plan.csv
-Итого: длина 3740.0, резов 18, занято 3830.0, остаток 170.0
-  труба 1: T07 T08 T11 | занято 935.0 | остаток 65.0
-  труба 2: T01 T02 T03 T05 | занято 950.0 | остаток 50.0
-  труба 3: T09 T10 T13 T14 T15 T16 | занято 990.0 | остаток 10.0
-  труба 4: T17 T18 T04 T12 T06 | занято 955.0 | остаток 45.0

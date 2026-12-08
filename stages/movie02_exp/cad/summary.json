@@ -1,0 +1,172 @@
+{
+  "generated_utc": "2026-12-08T07:20:28+00:00",
+  "source": {
+    "path": "/home/ignat/projects/boomboom/stages/movie02/cad/measurements.csv",
+    "sha256": "3425c0049c808eaea4385db9158a8cdef71774df72adddb9a9b4d40ecb59be78",
+    "fps": 30.0,
+    "duration_video_s": 173.03333333333333,
+    "n_impacts": 116,
+    "n_intervals": 115
+  },
+  "parameters": {
+    "min_impacts": 4,
+    "period_tol": 0.1,
+    "phase_tol": 20.0,
+    "near_phase_max": 25.0,
+    "slow_motion": 16.0,
+    "phase_zero": "переход стола снизу вверх через среднее положение"
+  },
+  "selection": {
+    "period_valid_intervals": 31,
+    "period_runs": 17,
+    "candidate_windows": 8,
+    "maximal_valid_windows": 3,
+    "selected_series": 3,
+    "near_miss_series": 1
+  },
+  "checks": [
+    {
+      "name": "impact_ids_unique",
+      "status": "OK",
+      "detail": "116 ударов, уникальных 116"
+    },
+    {
+      "name": "impact_fields_finite",
+      "status": "OK",
+      "detail": "t_video и phase_deg заполнены; f_inst есть у всех ударов серий"
+    },
+    {
+      "name": "selected_impacts_disjoint",
+      "status": "OK",
+      "detail": "12 ударов в 3 сериях; пересечений нет"
+    },
+    {
+      "name": "selected_are_maximal",
+      "status": "OK",
+      "detail": "3 из 3 maximal-окон"
+    },
+    {
+      "name": "phase_within_tolerance",
+      "status": "OK",
+      "detail": "макс. отклонение ≤ 20.0° для всех серий"
+    },
+    {
+      "name": "period_within_tolerance",
+      "status": "OK",
+      "detail": "|dt/T_local−1| ≤ 0.10 для всех интервалов"
+    },
+    {
+      "name": "near_miss_range",
+      "status": "OK",
+      "detail": "1 near-miss в диапазоне 20…25°"
+    }
+  ],
+  "series": [
+    {
+      "rank": 1,
+      "series_id": "S1",
+      "impact_ids": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "n_impacts": 4,
+      "n_intervals": 3,
+      "t_start_video_s": 39.88027,
+      "t_end_video_s": 44.97454,
+      "duration_video_s": 5.0942699999999945,
+      "T_mean_video_s": 1.7017978676752687,
+      "f_mean_video_hz": 0.5876138517943053,
+      "phase_mean_deg": 43.298891920757804,
+      "phase_max_dev_deg": 11.925108079242193,
+      "phase_circ_std_deg": 6.966837562610032,
+      "period_ratio_min": 0.9470617155612208,
+      "period_ratio_max": 1.066664604546132,
+      "period_ratio_rms": 0.05053240606066241,
+      "t_start_real_s": 2.492516875,
+      "t_end_real_s": 2.81090875,
+      "T_mean_real_s": 0.1063623667297043,
+      "f_mean_real_hz": 9.401821628708884
+    },
+    {
+      "rank": 2,
+      "series_id": "S2",
+      "impact_ids": [
+        66,
+        67,
+        68,
+        69
+      ],
+      "n_impacts": 4,
+      "n_intervals": 3,
+      "t_start_video_s": 92.63333,
+      "t_end_video_s": 97.9895,
+      "duration_video_s": 5.356170000000006,
+      "T_mean_video_s": 1.7442447120511069,
+      "f_mean_video_hz": 0.5733140499672615,
+      "phase_mean_deg": 2.014456036756871,
+      "phase_max_dev_deg": 14.324543963243116,
+      "phase_circ_std_deg": 9.535766402233778,
+      "period_ratio_min": 0.9949341402439014,
+      "period_ratio_max": 1.0622921295945653,
+      "period_ratio_rms": 0.03691901989930686,
+      "t_start_real_s": 5.789583125,
+      "t_end_real_s": 6.12434375,
+      "T_mean_real_s": 0.10901529450319418,
+      "f_mean_real_hz": 9.173024799476185
+    },
+    {
+      "rank": 3,
+      "series_id": "S3",
+      "impact_ids": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "n_impacts": 4,
+      "n_intervals": 3,
+      "t_start_video_s": 85.44936,
+      "t_end_video_s": 90.58183,
+      "duration_video_s": 5.132469999999998,
+      "T_mean_video_s": 1.7434460036892085,
+      "f_mean_video_hz": 0.57357669688878,
+      "phase_mean_deg": 295.539125898602,
+      "phase_max_dev_deg": 16.058874101398033,
+      "phase_circ_std_deg": 11.105314218680226,
+      "period_ratio_min": 0.9325250994624988,
+      "period_ratio_max": 1.0330735327348899,
+      "period_ratio_rms": 0.04515806931479262,
+      "t_start_real_s": 5.340585,
+      "t_end_real_s": 5.661364375,
+      "T_mean_real_s": 0.10896537523057553,
+      "f_mean_real_hz": 9.17722715022048
+    }
+  ],
+  "near_miss": [
+    {
+      "impact_ids": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "n_impacts": 4,
+      "t_start_video_s": 60.25806,
+      "t_end_video_s": 65.15838,
+      "phase_mean_deg": 43.68915637133423,
+      "phase_max_dev_deg": 20.81784362866577,
+      "phase_excess_deg": 0.81784362866577,
+      "period_ratio_min": 0.9377189644616285,
+      "period_ratio_max": 0.9785715644833044
+    }
+  ],
+  "notes": [
+    "Отбор выполнен по видео-времени; реальное время получено делением на slow_motion.",
+    "T_local — среднее из 1/f_inst_video_hz на концах интервала.",
+    "Фаза проверяется как максимальное отклонение от кругового среднего фазы серии.",
+    "maximal — окно нельзя расширить соседним ударом без нарушения допусков.",
+    "Из maximal-окон выбираются не пересекающиеся по ударам в порядке ранга."
+  ]
+}
